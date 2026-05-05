@@ -67,7 +67,7 @@ export default function Footer() {
 
         <div className="border-t border-zinc-900 py-5 flex flex-col sm:flex-row items-center justify-between gap-2">
           <p className="text-xs text-zinc-700">© {new Date().getFullYear()} Aya Rosemary Dooshima. All rights reserved.</p>
-          <p className="text-xs text-zinc-800">Built with Next.js &amp; Tailwind CSS</p>
+          <p className="text-xs text-zinc-800">Let's get to work!</p>
         </div>
       </div>
     </footer>
